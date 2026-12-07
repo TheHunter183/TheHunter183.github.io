@@ -30,7 +30,7 @@ In this video, I walk through the original Grazioso Salvare Animal Rescue Dashbo
 
   While enhancing and modifying the artifact, I learned how to effectively break down a monolithic script and isolate each part by their purpose, specifically the frontend with the layout, logic with the callbacks and the database. This made any future feature implementations significantly easier which will prove to be beneficial for my two following planned enhancements on the same artifact. The main challenge I faced when working on this enhancement was resolving Python import and deprecation errors. Some of the imports that worked for the jupyter notebook were either deprecated or used different syntax that I had to fix in order for the transition to fully work.
 
-###Link
+Link
 
 ## Enhancement Two: Software Design and Engineering
 
@@ -43,7 +43,7 @@ I selected this artifact for my ePortfolio because it was a full-application tha
 
   During the process of enhancing and modifying the artifact I learned more about algorithms and how the data that is used can heavily affect the success of said algorithm. While the formula for the scoring was generally simple, ensuring that it worked with the records of the shelter required repeated testing to ensure an accurate filter was created and edge cases were resolved. This goes with the one challenge I faced which was on the exact matching of the criteria. My initial testing always capped the match score at 50 instead of 100. While confused at first I realized that the breed of the dogs were not being scored because many dogs were mixed and the algorithm did not account for that. In order to fix this I had to switch the exact matching to substring matching that was not case-sensitive and then it worked perfectly.
 
-### Link
+Link
 
 
 
