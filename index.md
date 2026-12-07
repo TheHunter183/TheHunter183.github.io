@@ -32,8 +32,6 @@ In this video, I walk through the original Grazioso Salvare Animal Rescue Dashbo
 
 # Link
 
----
-
 ## Enhancement Two: Software Design and Engineering
 
   The artifact is the Grazioso Salvare interactive data dashboard, it was originally developed in April 2026 for CS-340 (Client/Server Development). It is a full-stack web application that was built with Python, Dash and MongoDB that allows users to interact with data from animal shelters with a dynamic data table and geolocation mapping and allows them to filter the data to search more efficiently
@@ -47,6 +45,5 @@ I selected this artifact for my ePortfolio because it was a full-application tha
 
 # Link
 
----
 
 
