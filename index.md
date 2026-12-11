@@ -1,7 +1,12 @@
 # Computer Science Capstone ePortfolio
 
 ## Professional Self-Assessment
-*Placeholder*
+
+Completing my coursework throughout the Bachelor of Science in Computer Science Program and my development of this ePortfolio has really shifted the way I view and approach software engineering. When I first started programming and studying computer science, I believed simply getting the code to compile and do the task I wanted it to do was almost entirely what needed to be done. However, going through the many courses between C++, OpenGL 3D graphics,  Java and Android mobile development, network security, reinforcement learning in Python, and full-stack MEAN web architecture, I learned that it was not enough for the code just to work but it also needed to be secure, scalable, and efficient.
+
+My interest in computer science started with my interest in game development and interactive 3D graphics. While that is my long term goal, the program has expanded my focus to full-stack software development. Developing this ePortfolio made me evaluate my past work from the perspective of a professional developer rather than just a student who was completing an assignment. Conducting a formal code review and refactoring the project into a more cohesive project helped me develop key skills that I will use in my career. Across the many projects I have done in the courses I have mentioned, I learned countless skills. From the foundations of full-stack architecture in which I learned the importance of the separation of the business logic, the user interfaces, and the data persistence. I also learned the process of in-depth debugging, which involves processes such as isolating variables, tracing the root cause through iterating, and testing different levels of functions in order to fix the bugs accordingly.
+
+Instead of having three different artifacts that would have been mostly unrelated, I chose to have this ePortfolio showcase the consolidated enhancements into a single artifact. The Grazioso Salvare Animal Rescue Dashboard, which was originally a monolithic Jupyter Notebook in CS-340, was able to be enhanced on each category. The enhancements started with Software Design and Engineering, refactoring the single file script into a modular MVC Dash web application. Following that, the Algorithms and Data Structures enhancement replaced basic filtering with a weighted match score that offered more dynamic filtering. Finally, for the Databases enhancement, the MongoDB layer was strengthened to be more secure and to improve the efficiency of querying. These three enhancements combined into the single artifact created a cleaner architecture that has smarted logic, is more secure, and has an optimized database.
 
 ---
 
