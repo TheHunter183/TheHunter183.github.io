@@ -20,8 +20,8 @@ In this video, I walk through the original Grazioso Salvare Animal Rescue Dashbo
 ---
 
 ## Artifact Utilized: Graziosos Salvare Animal Rescue Dashboard
-* **Original Artifact** []
-* **Enhanced Artifact** []
+* **[Original Artifact](https://github.com/TheHunter183/Original-Gazioso-Salvare-Animal-Rescue-Dashboard)**
+* **[Enhanced Artifact](https://github.com/TheHunter183/Enhanced-Gazioso-Salvare-Animal-Rescue-Dashboard)**
 
 ---
 
